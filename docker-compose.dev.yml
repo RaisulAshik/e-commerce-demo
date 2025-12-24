@@ -1,0 +1,14 @@
+version: '3'
+services:
+  app:
+    platform: linux/amd64  # Force AMD64 architecture
+    image: credenze/crdz-pvt-repo:crdz-shop-ui-dev
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+      args:
+        ENV: dev
+    ports:
+      - "8020:80"
+    env_file:
+      - .env.dev

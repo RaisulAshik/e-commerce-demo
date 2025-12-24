@@ -1,0 +1,43 @@
+# Stage 1: Build the React App
+FROM node:18 AS build
+
+# Set the working directory inside the container
+WORKDIR /app
+
+# Copy package.json and package-lock.json to leverage Docker cache
+COPY package.json package-lock.json ./
+
+# Install dependencies
+RUN npm ci
+
+# Copy the entire project
+COPY . .
+COPY .env.dev .env
+
+# # Build the Vite project based on the environment passed as ARG
+# ARG ENV=dev
+# ENV VITE_ENV=${ENV}
+
+# Build the React app
+RUN npm run build:dev
+
+# Stage 2: Serve the React App using Nginx
+FROM nginx:alpine
+
+# Set working directory
+WORKDIR /usr/share/nginx/html
+
+# Remove default nginx static files
+RUN rm -rf ./*
+
+# Copy build files from the previous stage
+COPY --from=build /app/build .
+
+# Copy custom Nginx config
+COPY nginx.conf /etc/nginx/nginx.conf
+
+# Expose port 80 for the server
+EXPOSE 80
+ENV NODE_ENV=dev
+# Start Nginx
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,0 +1,70 @@
+.shipping-addresses {
+  padding: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: Helvetica Neue, Helvetica, Arial, sans- serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.add-address-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-address-btn:hover {
+  background-color: #0056b3;
+}
+
+.address-list {
+  list-style: none;
+  padding: 0;
+}
+
+.address-item {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.address-item.default-address {
+  border-color: #007bff;
+  background-color: #f0f8ff;
+}
+
+.address-actions button {
+  margin-left: 8px;
+  background-color: transparent;
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.address-actions .set-default-btn {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+.address-actions .set-default-btn:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.address-actions .edit-btn:hover,
+.address-actions .delete-btn:hover {
+  background-color: #f8f9fa;
+}
