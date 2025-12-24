@@ -237,10 +237,11 @@ const Header: React.FC = () => {
                   component="img"
                   style={{
                     width: '120%',
-                    height: 'auto',
+                    height: '60%',
+                    // height: 'auto',
                     cursor: 'pointer',
                   }}
-                  src={require("../../../assets/Home/niruval.jpg")}
+                  src={require("../../../assets/Home/niruval.png")}
                   marginLeft={-4}
                 />
               </Grid2>

@@ -91,7 +91,7 @@ const Header: React.FC = () => {
       <Root>
         <CustomAppBar position="static">
           <CustomToolbar>
-            <Logo variant="h6">Credenze</Logo>
+            <Logo variant="h6">CodeGigz</Logo>
             <SearchBox>
               <CustomSelect value="All Categories" variant="outlined">
                 <MenuItem value="All Categories">All Categories</MenuItem>

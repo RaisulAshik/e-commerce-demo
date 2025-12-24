@@ -43,7 +43,7 @@ const MoneyRefund = () => {
                 Request a Refund
               </Typography>
               <Typography variant="body1" gutterBottom>
-                If you have purchased a product from Credenze, and you are not
+                If you have purchased a product from CodeGigz, and you are not
                 fully satisfied with your purchase, you can request a refund.
                 Please fill out the form below with your details, and our
                 customer service team will get back to you as soon as possible.

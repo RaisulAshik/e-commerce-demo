@@ -25,7 +25,7 @@ const Footer: React.FC = () => {
         <Grid container spacing={4}>
           <Grid item xs={12} md={3.6}>
             <Typography variant="h6" color="textPrimary" gutterBottom>
-              Credenze
+              CodeGigz
             </Typography>
             <Typography variant="body2" color="textSecondary" paragraph>
               Best information about the company goes here but now lorem ipsum is.

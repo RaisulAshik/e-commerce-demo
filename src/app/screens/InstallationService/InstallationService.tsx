@@ -39,13 +39,13 @@ const InstallationService = () => {
           <Grid item xs={12} md={6}>
             <Paper elevation={3} sx={{ p: 4 }}>
               <Typography variant="h6" gutterBottom>
-                Professional CCTV Installation by Credenze
+                Professional CCTV Installation by CodeGigz
               </Typography>
               <Typography
                 variant="body1"
                 style={{ marginBottom: (HEIGHT * 2) / 100 }}
               >
-                Ensure the safety and security of your premises with Credenze's
+                Ensure the safety and security of your premises with CodeGigz's
                 expert CCTV installation services. Our team of certified
                 technicians will assess your location, recommend the best
                 solutions, and install high-quality surveillance systems
@@ -75,7 +75,7 @@ const InstallationService = () => {
                 style={{ marginTop: (HEIGHT * 2) / 100 }}
               >
                 Note: Our installations come with a full warranty and 24/7
-                support. Contact Credenze to learn more about our maintenance
+                support. Contact CodeGigz to learn more about our maintenance
                 plans and ensure uninterrupted surveillance.
               </Typography>
             </Paper>

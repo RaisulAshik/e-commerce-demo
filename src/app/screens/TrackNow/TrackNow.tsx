@@ -32,7 +32,7 @@ const TrackNow = () => {
           <Grid item xs={12} md={6}>
             <Paper elevation={3} sx={{ p: 4 }}>
               <Typography variant="h6" gutterBottom>
-                Track your recent orders from Credenze
+                Track your recent orders from CodeGigz
               </Typography>
               <Typography
                 variant="body1"
@@ -62,7 +62,7 @@ const TrackNow = () => {
                 style={{ marginTop: (HEIGHT * 2) / 100 }}
               >
                 Note: Tracking information is updated every 24 hours. For any
-                inquiries, contact Credenze support.
+                inquiries, contact CodeGigz support.
               </Typography>
             </Paper>
           </Grid>

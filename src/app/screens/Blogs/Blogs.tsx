@@ -22,15 +22,15 @@ const blogPosts = [
     title: "5 Must-Have Security Cameras for Your Home",
     img: require("../../../assets/Home/Cctv.png"),
     snippet:
-      "Choosing the right security camera is crucial for your home’s safety. Here are five of the best cameras from Credenze to keep your home secure.",
+      "Choosing the right security camera is crucial for your home’s safety. Here are five of the best cameras from CodeGigz to keep your home secure.",
     link: "/blogs/5-must-have-security-cameras",
   },
   {
     id: 2,
-    title: "How to Set Up Your Credenze Camera System",
+    title: "How to Set Up Your CodeGigz Camera System",
     img: require("../../../assets/Home/Cctv.png"),
     snippet:
-      "Learn how to easily install and set up your new Credenze camera system in just a few simple steps.",
+      "Learn how to easily install and set up your new CodeGigz camera system in just a few simple steps.",
     link: "/blogs/how-to-setup-camera-system",
   },
   {
@@ -38,7 +38,7 @@ const blogPosts = [
     title: "The Benefits of AI-Powered Surveillance Cameras",
     img: require("../../../assets/Home/Cctv.png"),
     snippet:
-      "AI-powered cameras are revolutionizing the surveillance industry. Discover how Credenze integrates AI technology to provide smarter security solutions.",
+      "AI-powered cameras are revolutionizing the surveillance industry. Discover how CodeGigz integrates AI technology to provide smarter security solutions.",
     link: "/blogs/ai-powered-surveillance",
   },
 ];
@@ -62,7 +62,7 @@ const Blogs = () => {
           variant="h4"
           style={{ textAlign: "center", marginBottom: (HEIGHT * 4) / 100 }}
         >
-          Credenze Blogs
+          CodeGigz Blogs
         </Typography>
         <Grid container spacing={4} justifyContent="center">
           {blogPosts.map((post) => (

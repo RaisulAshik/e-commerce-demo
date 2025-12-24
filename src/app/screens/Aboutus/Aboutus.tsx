@@ -26,19 +26,19 @@ const AboutUs = () => {
           variant="h4"
           style={{ textAlign: "center", marginBottom: (HEIGHT * 4) / 100 }}
         >
-          About Credenze
+          About CodeGigz
         </Typography>
         <Grid container spacing={4} justifyContent="center">
           <Grid item xs={12} md={8}>
             <Paper elevation={3} sx={{ p: 4 }}>
               <Typography variant="h6" gutterBottom>
-                Welcome to Credenze
+                Welcome to CodeGigz
               </Typography>
               <Typography
                 variant="body1"
                 style={{ marginBottom: (HEIGHT * 2) / 100 }}
               >
-                Credenze is a leading provider of high-quality surveillance and
+                CodeGigz is a leading provider of high-quality surveillance and
                 camera solutions, offering the latest technology to keep your
                 home, business, and loved ones safe. Our range of products
                 includes cutting-edge AI-powered cameras, indoor and outdoor
@@ -48,7 +48,7 @@ const AboutUs = () => {
                 variant="body1"
                 style={{ marginBottom: (HEIGHT * 2) / 100 }}
               >
-                Founded in 2010, Credenze has been dedicated to innovation,
+                Founded in 2010, CodeGigz has been dedicated to innovation,
                 quality, and customer satisfaction. Our mission is to make
                 security and surveillance accessible to everyone, with reliable
                 products that meet your specific needs.
@@ -73,7 +73,7 @@ const AboutUs = () => {
                 variant="body1"
                 style={{ marginBottom: (HEIGHT * 2) / 100 }}
               >
-                At Credenze, our vision is to become a global leader in security
+                At CodeGigz, our vision is to become a global leader in security
                 solutions, driven by our core values of integrity, innovation,
                 and excellence. We are committed to providing exceptional
                 customer service and continually improving our products to meet
@@ -123,7 +123,7 @@ const AboutUs = () => {
                 variant="body1"
                 style={{ marginBottom: (HEIGHT * 2) / 100 }}
               >
-                At Credenze, we don’t just sell products – we build long-lasting
+                At CodeGigz, we don’t just sell products – we build long-lasting
                 relationships with our customers.
               </Typography>
             </Paper>

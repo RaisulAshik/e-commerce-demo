@@ -477,7 +477,7 @@ const ProductDetail: React.FC = () => {
                       <Box sx={{ mt: 4 }}>
                         <CardContent>
                           <Typography variant="subtitle2" sx={{ mb: 1 }}>
-                            Credenze Benefits
+                            CodeGigz Benefits
                           </Typography>
                           <List
                             sx={{
@@ -600,7 +600,7 @@ const ProductDetail: React.FC = () => {
                         {/* <CardContent><Grid container spacing={2}>
                           <Grid item xs={12} sm={6}>
                             <Typography variant="subtitle2" sx={{ fontSize: '16px', mb: 1 }}>
-                              Credenze Benefits
+                              CodeGigz Benefits
                             </Typography>
                             <List
                               sx={{

@@ -10,7 +10,7 @@ export const handlePayment = (orderResponse: any, navigate: any) => {
         key: "rzp_test_qHpBRBwDfZ5fxZ",
         amount: orderResponse.totalAmount,
         currency: "INR",
-        name: "Credenze",
+        name: "CodeGigz",
         description: "Ecommerce",
         image: "https://your-logo-url.com",
         order_id: orderResponse.razorpayOrderId,

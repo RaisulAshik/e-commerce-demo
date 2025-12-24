@@ -141,7 +141,7 @@ export const LoginComponent: React.FC<any> = ({ isRedirect, handleSubmit }) => {
                 <CardContent sx={{ textAlign: 'center', p: 6 }}>
                     <Box mb={2}>
                         <img
-                            src={require('../../../assets/Home/niruval.jpg')}
+                            src={require('../../../assets/Home/niruval.png')}
                             alt="OTP Verification"
                             style={{ width: '250px', height: 'auto' }}
                         />

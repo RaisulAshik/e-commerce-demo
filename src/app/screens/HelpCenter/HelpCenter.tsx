@@ -19,7 +19,7 @@ const HelpCenter = () => {
       <Header />
       <Container style={{ padding: "20px",marginTop: 100,  }}>
         <Typography variant="h4" align="center" gutterBottom>
-          Credenze Help Center
+          CodeGigz Help Center
         </Typography>
 
         <Box my={4}>
@@ -30,8 +30,8 @@ const HelpCenter = () => {
             <List>
               <ListItem>
                 <ListItemText
-                  primary="How do I set up my Credenze camera?"
-                  secondary="Setting up your Credenze camera is easy. Simply follow the instructions in the user manual provided in the box."
+                  primary="How do I set up my CodeGigz camera?"
+                  secondary="Setting up your CodeGigz camera is easy. Simply follow the instructions in the user manual provided in the box."
                 />
               </ListItem>
               <ListItem>
@@ -49,7 +49,7 @@ const HelpCenter = () => {
               <ListItem>
                 <ListItemText
                   primary="How can I contact customer support?"
-                  secondary="You can reach our customer support team via email at support@credenze.com or call us at 1-800-555-0199."
+                  secondary="You can reach our customer support team via email at support@CodeGigz.com or call us at 1-800-555-0199."
                 />
               </ListItem>
             </List>
@@ -93,7 +93,7 @@ const HelpCenter = () => {
               <ListItem>
                 <ListItemText
                   primary="Warranty Information"
-                  secondary="Find out about our warranty policies for all Credenze products."
+                  secondary="Find out about our warranty policies for all CodeGigz products."
                 />
                 <Button
                   variant="contained"
@@ -117,7 +117,7 @@ const HelpCenter = () => {
               If you have any further questions or need assistance, feel free to reach out to us:
             </Typography>
             <Typography variant="body1">
-              Email: <strong>support@credenze.com</strong>
+              Email: <strong>support@CodeGigz.com</strong>
             </Typography>
             <Typography variant="body1">
               Phone: <strong>1-800-555-0199</strong>
