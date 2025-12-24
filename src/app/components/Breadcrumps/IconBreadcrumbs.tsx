@@ -20,10 +20,15 @@ const IconBreadcrumbs: React.FC<IconBreadcrumbsProps> = ({ categoryId }) => {
         const fetchBreadcrumbs = async () => {
             try {
                 if (categoryId > 0) {
-                    const endpoint = `${GET_BREADCRUMBS}${categoryId}`;
-                    const response = await axiosPublicInstance.get(endpoint);
-                    const data: Breadcrumb[] = await response.data;
-                    setBreadcrumbs(data);
+                    // const endpoint = `${GET_BREADCRUMBS}${categoryId}`;
+                    // const response = await axiosPublicInstance.get(endpoint);
+                    // const data: Breadcrumb[] = await response.data;
+                    // setBreadcrumbs(data);
+                    setBreadcrumbs([
+                        { categoryId: 1, name: "Electronics", url: "/electronics" },
+                        { categoryId: 5, name: "Security & Surveillance", url: "/electronics/security" },
+                        { categoryId: 12, name: "CCTV Camera", url: null }
+                    ]);
                 }
             } catch (error) {
                 console.error('Failed to load breadcrumbs:', error);
