@@ -4,7 +4,7 @@ import Breadcrumbs from '@mui/material/Breadcrumbs';
 import Link from '@mui/material/Link';
 import HomeIcon from '@mui/icons-material/Home';
 import { axiosPublicInstance } from '../../redux/axiosInstance';
-import { GET_BREADCRUMBS, GET_PRODUCT_BY_ID } from '../../redux/apis';
+import { GET_BREADCRUMBS } from '../../redux/apis';
 import { useNavigate } from 'react-router-dom';
 import { Breadcrumb } from '../../classes/Breadcrump';
 

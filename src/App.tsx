@@ -1,6 +1,5 @@
 
-import React, { useEffect } from 'react';
-import ReactDOM from 'react-dom';
+import { useEffect } from 'react';
 import store from './app/redux/store';
 import { Provider } from 'react-redux';
 import AppRouter from './app/navigation';

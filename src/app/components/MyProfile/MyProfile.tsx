@@ -2,12 +2,7 @@ import React, { useEffect, useState } from "react";
 import {
     Box,
     Typography,
-    Grid,
-    Accordion,
-    AccordionDetails,
-    AccordionSummary,
 } from "@mui/material";
-import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import {
     CUSTOMERS
 } from "../../redux/apis";
@@ -15,7 +10,6 @@ import { MyProfile as MyProfileData } from "../../classes/MyProfile";
 import { axiosAuthInstance } from "../../redux/axiosInstance";
 
 const HEIGHT = window.innerHeight;
-const WIDTH = window.innerWidth;
 
 type Props = {
 };

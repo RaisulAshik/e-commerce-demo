@@ -124,7 +124,6 @@ const Header: React.FC = () => {
         }
       ];
 
-      // setData([{ categoryName: "All Categories", subCategories: response.data }]);
       setData(headerData)
     } catch (error) {
       console.error(error);
@@ -168,13 +167,13 @@ const Header: React.FC = () => {
       <ul className={level === 0 ? 'change' : level === 1 ? `dropdown-Category-1 level-${level}` : `dropdown-category-all level-${level}`} key={level}>
         {menu.map((item: any) => (
           <li
-            style={level == 0 ? { backgroundColor: "#f5f5f5" } : {}}
+            style={level === 0 ? { backgroundColor: "#f5f5f5" } : {}}
             key={item.categoryId}
             onMouseEnter={() => handleMouseEnter(level, item.categoryName)}
             onMouseLeave={() => handleMouseLeave(level)}
             onClick={(event) => handleClick(event, item)}
           >
-            {level != 0 ? <img style={{ marginRight: '8px' }} src={item && item.categoryImageUrl ? { url: item.categoryImageUrl } : require('../../../assets/camer.png')} /> : null}
+            {level !== 0 ? <img style={{ marginRight: '8px' }} src={item && item.categoryImageUrl ? { url: item.categoryImageUrl } : require('../../../assets/camer.png')} /> : null}
             {item.categoryName}
             {openDropdowns[level] === item.categoryName && item.subCategories.length > 0 &&
               renderMenu(item.subCategories, level + 1)}
@@ -203,13 +202,13 @@ const Header: React.FC = () => {
     }
   };
 
-  const handleChange = async (event: any, newValue: OptionType | null | any) => {
+  const handleChange = async (event: any, newValue: OptionType | null) => {
     setValue(newValue);
-    if (newValue && newValue.type == "Category") {
-      const response = await axiosPublicInstance.get(`${SEARCH_PRODUCTS_BY_CATEGORY}${newValue.id}`);
+    if (newValue && newValue.type === "Category") {
+      await axiosPublicInstance.get(`${SEARCH_PRODUCTS_BY_CATEGORY}${newValue.id}`);
       navigate("/productlist", { state: { categoryId: newValue.id, searchText: "" } })
     }
-    else if (newValue && newValue.type == "Product") {
+    else if (newValue && newValue.type === "Product") {
       navigate("/productdetail", { state: newValue.id })
     }
   };
@@ -272,7 +271,7 @@ const Header: React.FC = () => {
                     onInputChange={(event, newInputValue) =>
                       setInputValue(newInputValue)
                     }
-                    options={options ? options : []}
+                    options={options ?? []}
                     getOptionLabel={(option) => (option ? option.name : "")} // Use the "name" property for display
                     renderInput={(params) => (
                       <InputBase
@@ -287,7 +286,7 @@ const Header: React.FC = () => {
                         }}
                       />
                     )}
-                    PaperComponent={({ children }) => (
+                    PaperComponent={({ children }: any) => (
                       <Paper elevation={3} sx={{ marginTop: 1 }}>
                         {children}
                       </Paper>
@@ -386,7 +385,7 @@ const Header: React.FC = () => {
                 <Badge
                   badgeContent={cartCount}
                   color="error"
-                  invisible={cartCount == 0}
+                  invisible={cartCount === 0}
                   sx={{
                     "& .MuiBadge-dot": {
                       backgroundColor: '#c72a22',

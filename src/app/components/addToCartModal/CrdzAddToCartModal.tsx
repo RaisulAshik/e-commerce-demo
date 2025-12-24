@@ -43,7 +43,7 @@ const CrdzAddToCartModal: React.FC<CartModalInterface> = ({ productObj, quantity
     useEffect(() => {
         const savedCartStr = localStorage.getItem("customercarts");
         let existingCarts: any[] = [];
-        if (savedCartStr && savedCartStr != "") {
+        if (savedCartStr && savedCartStr !== "") {
             const savedCarts: any[] = JSON.parse(savedCartStr);
             setCustomerCarts(savedCarts);
             existingCarts = savedCarts!.map(cart => ({ id: cart.cartId, name: cart.cartName, keyId: cart.cartName + cart.cartId }));
@@ -113,7 +113,7 @@ const CrdzAddToCartModal: React.FC<CartModalInterface> = ({ productObj, quantity
     };
 
     const handleEntering = () => {
-        if (radioGroupRef.current != null) {
+        if (radioGroupRef.current !== null) {
             radioGroupRef.current.focus();
         }
     };
@@ -167,7 +167,7 @@ const CrdzAddToCartModal: React.FC<CartModalInterface> = ({ productObj, quantity
                 <div className="d-flex align-items-center justify-content-between cursor">
                     <Typography><strong>{cart.name}</strong></Typography>
                     <Button
-                        style={{ paddingTop: '0px', visibility: cart.id != 0 ? 'visible' : 'hidden' }}
+                        style={{ paddingTop: '0px', visibility: cart.id !== 0 ? 'visible' : 'hidden' }}
                         size="sm"
                         variant="link"
                         onClick={(e) => handleEditClick(index, e)}
